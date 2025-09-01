@@ -16,10 +16,9 @@
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
+                "src/favicon.ico",
+                "src/assets"
+              
             ],
             "styles": [
               "src/styles.css"
@@ -81,5 +80,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "dca4d0e6-a60c-4533-94c7-6ef682ab3037"
   }
 }

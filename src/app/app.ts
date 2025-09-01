@@ -8,5 +8,10 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('Angular_1');
+  protected readonly ficha = signal(283);
+  protected readonly programa = signal('ADSO');
+  protected readonly NOMBRE = signal('Julian Gordillo');
+  protected readonly jornada = signal('Diurna');
+  protected readonly telefono = signal(3127370811);
+  protected readonly foto = signal('assets/usr.png');
 }
